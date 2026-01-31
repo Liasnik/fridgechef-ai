@@ -1,0 +1,5 @@
+{
+  "name": "Copy of FridgeChef AI",
+  "description": "A smart culinary assistant that identifies ingredients from your fridge photo and suggests tailored recipes with step-by-step cooking guidance.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
